@@ -1,0 +1,207 @@
+course_id,course_name,credits
+ECE202,Signals and Systems,3
+ECE203,Digital Signal Processing (DSP),4
+ECE204,Transportation Engineering,3
+ECE205,Power Systems,4
+ECE206,Control Systems,4
+ECE207,Database Management Systems (DBMS),4
+ECE208,Control Systems,4
+ECE209,Power Systems,4
+ECE210,Electrical Machines,3
+ECE211,Communication Systems,4
+ECE212,Power Systems,4
+ECE213,Communication Systems,4
+ECE214,Communication Systems,4
+ECE215,Communication Systems,4
+ECE216,Transportation Engineering,3
+ECE217,Power Systems,4
+ECE218,Geotechnical Engineering,3
+ECE219,Signals and Systems,3
+ECE220,Computer Networks,4
+ECE221,Database Management Systems (DBMS),4
+ECE222,Electrical Machines,3
+ECE223,Digital Signal Processing (DSP),4
+ECE224,Digital Signal Processing (DSP),4
+ECE225,Geotechnical Engineering,3
+ECE226,Fluid Mechanics,3
+ECE227,Web Technologies,3
+ECE228,Cloud Computing,4
+ECE229,Communication Systems,4
+ECE230,Electrical Machines,3
+ECE231,Database Management Systems (DBMS),4
+ECE232,Communication Systems,4
+ECE233,Power Systems,4
+ECE234,Fluid Mechanics,3
+ECE235,Web Technologies,3
+ECE236,Communication Systems,4
+ECE237,Operating Systems (OS),3
+ECE238,Electrical Machines,3
+ECE239,Electrical Machines,3
+ECE240,Cloud Computing,4
+ECE241,Communication Systems,4
+ECE242,Cloud Computing,4
+ECE243,Digital Signal Processing (DSP),4
+ECE244,Web Technologies,3
+ECE245,Machine Design,4
+ECE246,Database Management Systems (DBMS),4
+ECE247,Machine Design,4
+ECE248,Communication Systems,4
+ECE249,Computer Networks,4
+ECE250,Electrical Machines,3
+ECE251,Cloud Computing,4
+ECE252,Cloud Computing,4
+ECE253,Transportation Engineering,3
+ECE254,Electrical Machines,3
+ECE255,Machine Design,4
+ECE256,Power Systems,4
+ECE257,Cloud Computing,4
+ECE258,Fluid Mechanics,3
+ECE259,Fluid Mechanics,3
+ECE260,Algorithms Design (AD),4
+ECE261,Communication Systems,4
+ECE262,Database Management Systems (DBMS),4
+ECE263,Power Systems,4
+ECE264,Fluid Mechanics,3
+ECE265,Data Structures (DS),4
+ECE266,Machine Design,4
+ECE267,Fluid Mechanics,3
+ECE268,Machine Design,4
+ECE269,Digital Signal Processing (DSP),4
+ECE270,Control Systems,4
+ECE271,Digital Signal Processing (DSP),4
+ECE272,Structural Analysis,4
+ECE273,Control Systems,4
+ECE274,Geotechnical Engineering,3
+ECE275,Web Technologies,3
+ECE276,Machine Design,4
+ECE277,Operating Systems (OS),3
+ECE278,Communication Systems,4
+ECE279,Fluid Mechanics,3
+ECE280,Thermodynamics,4
+ECE281,Cloud Computing,4
+ECE282,Cloud Computing,4
+ECE283,Transportation Engineering,3
+ECE284,Computer Networks,4
+ECE285,Web Technologies,3
+ECE286,Database Management Systems (DBMS),4
+ECE287,Electrical Machines,3
+ECE288,Algorithms Design (AD),4
+ECE289,Signals and Systems,3
+ECE290,Web Technologies,3
+ECE291,Structural Analysis,4
+ECE292,Power Systems,4
+ECE293,Control Systems,4
+ECE294,Control Systems,4
+ECE295,Machine Design,4
+ECE296,Cloud Computing,4
+ECE297,Database Management Systems (DBMS),4
+ECE298,Power Systems,4
+ECE299,Fluid Mechanics,3
+ECE300,Geotechnical Engineering,3
+ECE301,Communication Systems,4
+ECE302,Digital Signal Processing (DSP),4
+ECE303,Thermodynamics,4
+ECE304,Algorithms Design (AD),4
+ECE305,Power Systems,4
+ECE306,Machine Design,4
+ECE307,Signals and Systems,3
+ECE308,Data Structures (DS),4
+ECE309,Database Management Systems (DBMS),4
+ECE310,Database Management Systems (DBMS),4
+ECE311,Geotechnical Engineering,3
+ECE312,Communication Systems,4
+ECE313,Operating Systems (OS),3
+ECE314,Digital Signal Processing (DSP),4
+ECE315,Thermodynamics,4
+ECE316,Cloud Computing,4
+ECE317,Control Systems,4
+ECE318,Machine Design,4
+ECE319,Machine Design,4
+ECE320,Computer Networks,4
+ECE321,Communication Systems,4
+ECE322,Structural Analysis,4
+ECE323,Geotechnical Engineering,3
+ECE324,Thermodynamics,4
+ECE325,Communication Systems,4
+ECE326,Web Technologies,3
+ECE327,Digital Signal Processing (DSP),4
+ECE328,Thermodynamics,4
+ECE329,Algorithms Design (AD),4
+ECE330,Electrical Machines,3
+ECE331,Computer Networks,4
+ECE332,Signals and Systems,3
+ECE333,Web Technologies,3
+ECE334,Digital Signal Processing (DSP),4
+ECE335,Digital Signal Processing (DSP),4
+ECE336,Database Management Systems (DBMS),4
+ECE337,Computer Networks,4
+ECE338,Machine Design,4
+ECE339,Web Technologies,3
+ECE340,Computer Networks,4
+ECE341,Data Structures (DS),4
+ECE342,Thermodynamics,4
+ECE343,Operating Systems (OS),3
+ECE344,Algorithms Design (AD),4
+ECE345,Thermodynamics,4
+ECE346,Computer Networks,4
+ECE347,Thermodynamics,4
+ECE348,Communication Systems,4
+ECE349,Thermodynamics,4
+ECE350,Cloud Computing,4
+ECE351,Operating Systems (OS),3
+ECE352,Power Systems,4
+ECE353,Database Management Systems (DBMS),4
+ECE354,Electrical Machines,3
+ECE355,Operating Systems (OS),3
+ECE356,Geotechnical Engineering,3
+ECE357,Control Systems,4
+ECE358,Fluid Mechanics,3
+ECE359,Control Systems,4
+ECE360,Geotechnical Engineering,3
+ECE361,Operating Systems (OS),3
+ECE362,Geotechnical Engineering,3
+ECE363,Communication Systems,4
+ECE364,Algorithms Design (AD),4
+ECE365,Cloud Computing,4
+ECE366,Digital Signal Processing (DSP),4
+ECE367,Thermodynamics,4
+ECE368,Communication Systems,4
+ECE369,Digital Signal Processing (DSP),4
+ECE370,Structural Analysis,4
+ECE371,Power Systems,4
+ECE372,Machine Design,4
+ECE373,Algorithms Design (AD),4
+ECE374,Digital Signal Processing (DSP),4
+ECE375,Thermodynamics,4
+ECE376,Control Systems,4
+ECE377,Electrical Machines,3
+ECE378,Fluid Mechanics,3
+ECE379,Communication Systems,4
+ECE380,Web Technologies,3
+ECE381,Thermodynamics,4
+ECE382,Structural Analysis,4
+ECE383,Computer Networks,4
+ECE384,Transportation Engineering,3
+ECE385,Control Systems,4
+ECE386,Machine Design,4
+ECE387,Transportation Engineering,3
+ECE388,Fluid Mechanics,3
+ECE389,Signals and Systems,3
+ECE390,Data Structures (DS),4
+ECE391,Geotechnical Engineering,3
+ECE392,Algorithms Design (AD),4
+ECE393,Control Systems,4
+ECE394,Signals and Systems,3
+ECE395,Signals and Systems,3
+ECE396,Digital Signal Processing (DSP),4
+ECE397,Cloud Computing,4
+ECE398,Database Management Systems (DBMS),4
+ECE399,Digital Signal Processing (DSP),4
+ECE400,Cloud Computing,4
+ECE401,Communication Systems,4
+ECE402,Communication Systems,4
+ECE403,Machine Design,4
+ECE404,Digital Signal Processing (DSP),4
+ECE405,Data Structures (DS),4
+ECE406,Thermodynamics,4
+ECE407,Computer Networks,4

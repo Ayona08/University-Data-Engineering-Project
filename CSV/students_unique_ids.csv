@@ -1,0 +1,207 @@
+student_id,student_name,gender,department
+STU-CE6265,Amit,Male,CSE
+STU-CE6265,Zainab,Female,IT
+STU-CE6265,Yusuf,Male,ECE
+STU-CE6265,Mariam,Female,ME
+STU-CE6265,Hassan,Male,ME
+STU-CE6265,Nasreen,Female,CSE
+STU-CE6265,Abdul,Male,IT
+STU-CE6265,Nadia,Female,IT
+STU-CE6265,Ali,Male,CSE
+STU-CE6265,Sofia,Female,CSE
+STU-CE6265,Hussein,Male,CSE
+STU-CE6265,Amina,Female,ECE
+STU-CE6265,Mustafa,Male,CSE
+STU-CE6265,Sumaya,Female,ECE
+STU-CE6265,Khalid,Male,CE
+STU-CE6265,Sara,Female,ECE
+STU-CE6265,Jamal,Male,ECE
+STU-CE6265,Nour,Female,EE
+STU-CE6265,Sufiyan,Male,ECE
+STU-CE6265,Sufiyana,Female,ECE
+STU-CE6265,Bushara,Female,CSE
+STU-CE6265,Hajara,Female,CSE
+STU-CE6265,Shana,Female,ECE
+STU-CE6265,Musthafa,Male,IT
+STU-CE6265,Fathima,Female,EE
+STU-CE6265,John Doe,Male,CSE
+STU-CE6265,Mary Smith,Female,ME
+STU-CE6265,David Johnson,Male,ME
+STU-CE6265,Maria Garcia,Female,ECE
+STU-CE6265,Mohammed Ahmed,Male,IT
+STU-CE6265,Fatima Khan,Female,EE
+STU-CE6265,Michael Williams,Male,ME
+STU-CE6265,Lakshmi Singh,Female,EE
+STU-CE6265,William Brown,Male,EE
+STU-CE6265,Hana Patel,Female,CSE
+STU-CE6265,Jose Lopez,Male,ECE
+STU-CE6265,Sakura Kim,Female,EE
+STU-CE6265,Ahmed Ali,Male,EE
+STU-CE6265,Mei Chen,Female,CE
+STU-CE6265,Robert Miller,Male,IT
+STU-CE6265,Sofia Rodriguez,Female,ME
+STU-CE6265,Juan Martinez,Male,ME
+STU-CE6265,Yuki Sato,Female,CE
+STU-CE6265,Anna Ivanova,Female,IT
+STU-CE6265,Rajesh Kumar,Male,IT
+STU-CE6265,Priya Sharma,Female,CE
+STU-CE6265,Rahul Gupta,Male,ME
+STU-CE6265,Neha Verma,Female,ECE
+STU-CE6265,Vijay Reddy,Male,IT
+STU-CE6265,Aisha Malik,Female,CE
+STU-CE6265,Sanjay Chaudhary,Male,CSE
+STU-CE6265,Pooja Agarwal,Female,IT
+STU-CE6265,Anand Jha,Male,ME
+STU-CE6265,Kavita Yadav,Female,ECE
+STU-CE6265,Gopal Shukla,Male,ME
+STU-CE6265,Sushma Mehta,Female,CE
+STU-CE6265,Ahamed,Male,CE
+STU-CE6265,Hiroshi Tanaka,Male,IT
+STU-CE6265,Akiko Suzuki,Female,CSE
+STU-CE6265,Takashi Yamamoto,Male,ME
+STU-CE6265,Yumi Nakamura,Female,CE
+STU-CE6265,Wei Chen,Male,ME
+STU-CE6265,Li Zhang,Female,CE
+STU-CE6265,Hui Wang,Male,EE
+STU-CE6265,Xiaoyan Li,Female,CE
+STU-CE6265,Jiang Wu,Male,IT
+STU-CE6265,Yan Zhao,Female,CE
+STU-CE6265,Ling Liu,Male,IT
+STU-CE6265,Mei Ling,Female,IT
+STU-CE6265,Ahmad Al-Mansoori,Male,EE
+STU-CE6265,Fatima Hassan,Female,CSE
+STU-CE6265,Mohammed Abdullah,Male,IT
+STU-CE6265,Layla Ahmed,Female,CSE
+STU-CE6265,Ali Al Sayed,Male,IT
+STU-CE6265,Amina Khalid,Female,CE
+STU-CE6265,Omar Al Mazroui,Male,CSE
+STU-CE6265,Nadia Ibrahim,Female,EE
+STU-CE6265,Khaled Al Obaid,Male,CE
+STU-CE6265,Samira Ahmed,Female,ME
+STU-CE6265,Saad Al Rashid,Male,IT
+STU-CE6265,Farida Hassan,Female,ECE
+STU-CE6265,Karim Al Qasimi,Male,CE
+STU-CE6265,Leila Ali,Female,ME
+STU-CE6265,Yousef Al Malik,Male,IT
+STU-CE6265,Jamila Khan,Female,ECE
+STU-CE6265,Ibrahim Al Farsi,Male,CE
+STU-CE6265,Sanaa Khalifa,Female,IT
+STU-CE6265,Hamza Al Gharib,Male,ECE
+STU-CE6265,Amira Hamed,Female,EE
+STU-CE6265,Tariq Al Saadi,Male,CSE
+STU-CE6265,Randa Nasser,Female,CSE
+STU-CE6265,Lekha Nair,Female,IT
+STU-CE6265,Arun Kumar,Male,CSE
+STU-CE6265,Deepa Raj,Female,CE
+STU-CE6265,Prakash Pillai,Male,ME
+STU-CE6265,Anu Thomas,Female,CSE
+STU-CE6265,Ravi Menon,Male,ME
+STU-CE6265,Shiny Mathew,Female,ME
+STU-CE6265,Ramesh Nair,Male,IT
+STU-CE6265,Gita Pillai,Female,ECE
+STU-CE6265,Sunil Kumar,Male,IT
+STU-CE6265,Maya Devi,Female,ECE
+STU-CE6265,Rajeev Menon,Male,EE
+STU-CE6265,Latha Soman,Female,CSE
+STU-CE6265,Ajit Nair,Male,CSE
+STU-CE6265,Sarita Raghavan,Female,EE
+STU-CE6265,Vikram Nair,Male,CE
+STU-CE6265,Rekha Suresh,Female,ECE
+STU-CE6265,Ajay Kumar,Male,ME
+STU-CE6265,Sheela Nair,Female,ME
+STU-CE6265,Manoj Kumar,Male,EE
+STU-CE6265,Sreeja Soman,Female,ECE
+STU-CE6265,Suresh Menon,Male,EE
+STU-CE6265,Zabreena,Female,EE
+STU-CE6265,Safwan,Male,ME
+STU-CE6265,Jijoy,Male,CE
+STU-CE6265,Henna,Female,CSE
+STU-CE6265,Fenna,Female,EE
+STU-CE6265,Liya Fathima,Female,CSE
+STU-CE6265,Sheyz Mohammed,Male,ME
+STU-CE6265,Saidalavi,Male,EE
+STU-CE6265,Majeed,Male,CE
+STU-CE6265,Maajid,Male,ME
+STU-CE6265,Mohammed Fasil,Male,IT
+STU-CE6265,Jaseel,Male,IT
+STU-CE6265,Sabeel,Male,CE
+STU-CE6265,Mohammed Nihal,Male,IT
+STU-CE6265,Manzoor,Male,CSE
+STU-CE6265,Hajara,Female,ECE
+STU-CE6265,Mansoora,Female,CE
+STU-CE6265,Afeefa Sherin,Female,EE
+STU-CE6265,Sherin,Female,CE
+STU-CE6265,Bilu,Female,EE
+STU-CE6265,Silu,Female,ECE
+STU-CE6265,Nafeesha,Female,EE
+STU-CE6265,Shaguftha,Female,ECE
+STU-CE6265,Daburnus,Male,CSE
+STU-CE6265,Mamooty,Male,EE
+STU-CE6265,Mohanlal,Male,EE
+STU-CE6265,Sideeq,Male,CSE
+STU-CE6265,Ajmal,Male,CSE
+STU-CE6265,Afi,Female,ECE
+STU-CE6265,Rasheeda,Female,IT
+STU-CE6265,Rasheed,Male,CSE
+STU-CE6265,Shaz,Male,CSE
+STU-CE6265,Jabir,Male,IT
+STU-CE6265,Salman,Male,CSE
+STU-CE6265,Mohammed Shaheem,Male,CSE
+STU-CE6265,Vadood,Male,IT
+STU-CE6265,Nishab,Male,ECE
+STU-CE6265,Fayis,Male,EE
+STU-CE6265,Salih,Male,EE
+STU-CE6265,Tovino,Male,ME
+STU-CE6265,Thomas,Male,ME
+STU-CE6265,Ansaad,Male,EE
+STU-CE6265,Adil,Male,IT
+STU-CE6265,Prithvi,Male,CSE
+STU-CE6265,Raj,Male,IT
+STU-CE6265,Rani,Female,CE
+STU-CE6265,Malika,Female,ECE
+STU-CE6265,Mali,Female,CSE
+STU-CE6265,Rajila,Female,EE
+STU-CE6265,Kunjipa,Male,ME
+STU-CE6265,Molu,Female,IT
+STU-CE6265,Monu,Male,EE
+STU-CE6265,Manu,Male,CE
+STU-CE6265,Malu,Female,ME
+STU-CE6265,Bappu,Male,EE
+STU-CE6265,Kadeeja,Female,ECE
+STU-CE6265,Shaana,Female,ME
+STU-CE6265,Sahman,Male,EE
+STU-CE6265,Mashood,Male,CSE
+STU-CE6265,Midlaj,Male,CSE
+STU-CE6265,Tim,Male,ECE
+STU-CE6265,Megana,Female,IT
+STU-CE6265,Ajmal,Male,CE
+STU-CE6265,Ashif,Male,CE
+STU-CE6265,Asif,Male,CE
+STU-CE6265,Salaahu,Male,CSE
+STU-CE6265,Salahudeen,Male,EE
+STU-CE6265,Sinan,Male,EE
+STU-CE6265,Shuhaif,Male,IT
+STU-CE6265,Jasid,Male,ME
+STU-CE6265,Abid,Male,CSE
+STU-CE6265,Adhila,Female,ME
+STU-CE6265,Shahas,Male,EE
+STU-CE6265,Ansira,Female,IT
+STU-CE6265,Karthik,Male,CE
+STU-CE6265,Shahal,Male,EE
+STU-CE6265,Fairs Nisar,Male,IT
+STU-CE6265,Savood,Male,EE
+STU-CE6265,Athif Mohammed,Male,CE
+STU-CE6265,Fayona,Female,ECE
+STU-CE6265,Shezin,Male,ME
+STU-CE6265,Muhamed Fayas,Male,ME
+STU-CE6265,Afsa,Female,EE
+STU-CE6265,Sameera,Female,CSE
+STU-CE6265,Sulaikha,Female,CE
+STU-CE6265,Suharabi,Female,IT
+STU-CE6265,Surumi,Female,EE
+STU-CE6265,Suhana,Female,EE
+STU-CE6265,Susan Thomas,Female,ME
+STU-CE6265,Ana,Female,CSE
+STU-CE6265,Minnu,Female,CE
+STU-CE6265,Minha,Female,EE
+STU-CE6265,Minhaj,Male,IT
